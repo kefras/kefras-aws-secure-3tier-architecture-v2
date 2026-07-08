@@ -2,6 +2,13 @@
 
 A production-ready, secure, and resilient 3-tier cloud application environment provisioned entirely via Infrastructure as Code (Terraform). This project models a secure web layout and documents active live-chaos testing to measure business continuity metrics.
 
+
+## 🏗️ Architecture & System Design
+
+<p align="center">
+  <img src="week 10 architectural diagram.png" alt="Architectural Diagram" width="650">
+</p>
+
 ## 🏗️ Architectural Blueprint
 
 * **Networking Tier:** Custom VPC deployed across multiple Availability Zones (`us-east-1a` and `us-east-1b`) featuring isolated public web subnets and restricted private database subnets.
